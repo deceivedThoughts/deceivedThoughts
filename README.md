@@ -7,18 +7,12 @@
 <img src="Untitled43_20261030171226.png" width="400">
 </p>
 <p align="center">
-  ｡ ׁ ༷<img src="09631085.gif" width="20"> ྀི𓈒 &nbsp;&nbsp;&nbsp;&nbsp; ˘ ໑𓏼  ུ۪۪݃<br>
+  ｡ ׁ ༷<img src="bce7eba1.gif" width="20"> ྀི𓈒 &nbsp;&nbsp;&nbsp;&nbsp; ˘ ໑𓏼  ུ۪۪݃<br>
  <p align="center">
   𓈒𝕠𝕟𝕝ʸ&nbsp;&nbsp;ᶠ𝕠𝕣 ᵖᵗ&nbsp;&nbsp; ֺ۪⑅ &nbsp;&nbsp;  &nbsp; 𓈒ໃ ׂ ˳݂<br>
 <p align="center">
-   ꒰ 𓈒 ۫ ᶠʳᕪᕪ𝕝ʸ &nbsp;  𝕚𝕟ᵗ &nbsp; <img src="78427698.gif" width="20">𓏼˚̣̣̣
+   ꒰ 𓈒 ۫ ᶠʳᕪᕪ𝕝ʸ &nbsp;  𝕚𝕟ᵗ &nbsp; <img src="tumblr_20825132b884dc36cbca76c52a4c81f7_f8908baa_75.gif" width="20">𓏼˚̣̣̣
 </p>
 <p align="center">
-  𓏼 &nbsp; ꒱꒱ ྀི<img src="teapot2.gif" width="20">⑅ ֺ𓂂<br>
-</p>
-<p align="center">
-  𓏪 ݄ ׄ ̼e &nbsp; 𝕟𑄝ოe &nbsp;&nbsp; ✿人𓏼 ׅ𓈒 ֺ<br>
-</p>
-<p align="center">
-  ۫ ˖ 𓈈 ྀྀᧆ𓈒 𓎐 &nbsp; text &nbsp; ೃ࿔
+  <img src="Untitled9_20261203141836.png" width="40"> &nbsp;&nbsp; <img src="Main_Map_%28Divided%29.webp" width="40">
 </p>
