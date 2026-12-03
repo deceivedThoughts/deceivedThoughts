@@ -14,7 +14,7 @@
    ꒰ 𓈒 ۫ ᶠʳᕪᕪ𝕝ʸ &nbsp;  𝕚𝕟ᵗ &nbsp; <img src="tumblr_20825132b884dc36cbca76c52a4c81f7_f8908baa_75.gif" width="20">𓏼˚̣̣̣  ꒱  ݂ ۫
 </p>
 <p align="center">
-    ྀི  ۫<a href="https://rentry.co/lgnis">ʳᕪ𝕟ᵗʳʸ</a>
+    ྀི  ۫<a href="https://rentry.co/lgnis">ʳᕪ𝕟ᵗʳʸ</a>&nbsp;&nbsp;   &nbsp; ྀི  <a href="https://pronouns.cc/@br3athtaking.beauty">.cc</a>
 <p align="center">
   <img src="Untitled11_20261203144630.png" width="400">
 </p>
