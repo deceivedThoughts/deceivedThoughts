@@ -13,6 +13,3 @@
 <p align="center">
    ꒰ 𓈒 ۫ ᶠʳᕪᕪ𝕝ʸ &nbsp;  𝕚𝕟ᵗ &nbsp; <img src="tumblr_20825132b884dc36cbca76c52a4c81f7_f8908baa_75.gif" width="20">𓏼˚̣̣̣
 </p>
-<p align="center">
-  <img src="Untitled9_20261203141836.png" width="40"> &nbsp;&nbsp; <img src="Main_Map_%28Divided%29.webp" width="40">
-</p>
