@@ -17,7 +17,7 @@
   𓏼 &nbsp; ꒱꒱ ྀི<img src="teapot2.gif" width="20">⑅ ֺ𓂂<br>
 </p>
 <p align="center">
-  𓏪 ݄ ׄ ̼e &nbsp; 𝕟𑄝ოe͟ &nbsp;&nbsp; ✿人𓏼 ׅ𓈒 ֺ<br>
+  𓏪 ݄ ׄ ̼e &nbsp; 𝕟𑄝ოe &nbsp;&nbsp; ✿人𓏼 ׅ𓈒 ֺ<br>
 </p>
 <p align="center">
   ۫ ˖ 𓈈 ྀྀᧆ𓈒 𓎐 &nbsp; text &nbsp; ೃ࿔
