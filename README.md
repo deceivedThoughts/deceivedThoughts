@@ -7,6 +7,10 @@
 <img src="Untitled43_20261030171226.png" width="400">
 </p>
 <p align="center">
+  ｡ ׁ ༷ e ྀི𓈒 &nbsp;&nbsp;&nbsp;&nbsp; ˘ ໑𓏼 猫 ུ۪۪݃<br>
+  𓈒ŋ𐐼ოℯ &nbsp;&nbsp; ֺ۪⑅ &nbsp;&nbsp; ⁰𝟘 &nbsp; 𓈒ໃ ׂ ˳݂<br>
+  ꒰ 𓈒 ۫ 𝕥ex͟t &nbsp; 𝕥ex𝕥 &nbsp; e𓏼˚̣̣̣
+</p>
 
 
 </p>
