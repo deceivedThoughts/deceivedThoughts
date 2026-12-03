@@ -14,7 +14,7 @@
    ꒰ 𓈒 ۫ ᶠʳᕪᕪ𝕝ʸ &nbsp;  𝕚𝕟ᵗ &nbsp; <img src="78427698.gif" width="20">𓏼˚̣̣̣
 </p>
 <p align="center">
-  𓏼 &nbsp; ꒱꒱ ྀི<img src="tumblr_3f3c34dac5d00f1b84267355d0359402_c91321da_75.gif" width="20">⑅ ֺ𓂂<br>
+  𓏼 &nbsp; ꒱꒱ ྀི<img src="teapot2.gif" width="20">⑅ ֺ𓂂<br>
 </p>
 <p align="center">
   𓏪 ݄ ׄ ̼e &nbsp; 𝕟𑄝ოe͟ &nbsp;&nbsp; ✿人𓏼 ׅ𓈒 ֺ<br>
