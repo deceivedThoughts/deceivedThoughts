@@ -11,7 +11,7 @@
  <p align="center">
   𓈒𝕠𝕟𝕝ʸ&nbsp;&nbsp;ᶠ𝕠𝕣 ᵖᵗ&nbsp;&nbsp; ֺ۪⑅ &nbsp;&nbsp;  &nbsp; 𓈒ໃ ׂ ˳݂<br>
 <p align="center">
-   ꒰ 𓈒 ۫ ᶠʳᕪᕪ𝕝ʸ &nbsp;  𝕚𝕟ᵗ &nbsp; <img src="tumblr_20825132b884dc36cbca76c52a4c81f7_f8908baa_75.gif" width="20">𓏼˚̣̣̣
+   ꒰ 𓈒 ۫ ᶠʳᕪᕪ𝕝ʸ &nbsp;  𝕚𝕟ᵗ &nbsp; <img src="tumblr_20825132b884dc36cbca76c52a4c81f7_f8908baa_75.gif" width="20">𓏼˚̣̣̣  ꒱  ݂ ۫
 </p>
 <p align="center">
 <img src="Untitled11_20261203144630.png" width="400">
